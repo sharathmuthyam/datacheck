@@ -1,0 +1,11 @@
+order_id,customer_email,quantity,status,ship_state
+1001,alice@example.com,3,shipped,CA
+1002,bob@example.com,1,shipped,TX
+1003,,2,pending,NY
+1004,carol@example.com,-1,shipped,WA
+1005,dave@example.com,5,cancelled,OR
+1006,dave@example.com,5,cancelled,OR
+1007,erin@example.com,2,unknown_status,CA
+1008,frank@example,4,shipped,TX
+1009,grace@example.com,0,pending,FL
+1010,heidi@example.com,150,shipped,NY

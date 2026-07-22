@@ -1,0 +1,19 @@
+checks:
+  - type: not_null
+    column: customer_email
+
+  - type: unique
+    column: order_id
+
+  - type: in_range
+    column: quantity
+    min_value: 1
+    max_value: 100
+
+  - type: allowed_values
+    column: status
+    values: [shipped, pending, cancelled]
+
+  - type: matches_regex
+    column: customer_email
+    pattern: '^[\w.+-]+@[\w-]+\.[\w.-]+$'
